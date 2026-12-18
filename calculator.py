@@ -58,12 +58,25 @@ B = None
 operator = None
 
 
+def clear_all():
+    global A, B, operator
+    A = "0"
+    B = None
+    operator = None
+
+
 def button_clicked(value):
     global top_symbols, right_symbols, label, A, B, operator
     if value in right_symbols:
         pass
     elif value in top_symbols:
-        pass
+        if value == "AC":
+            clear_all()
+            label["text"] = "0"
+        elif value == "+/-":
+            pass
+        elif value == "%":
+            pass
     else:  # digit or .
         if value == ".":
             if value not in label["text"]:
