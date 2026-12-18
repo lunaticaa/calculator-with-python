@@ -30,9 +30,9 @@ window.resizable(False, False)
 
 frame = tkinter.Frame(window)
 label = tkinter.Label(frame, text="0", font=("Arial", 45),
-                      background=black_color, foreground=color_white)
+                      background=black_color, foreground=color_white, anchor="e")
 
-label.grid(row=0, column=0)
+label.grid(row=0, column=0, columnspan=column_count, sticky="we")
 
 # buttons
 for row in range(row_count):
@@ -41,6 +41,7 @@ for row in range(row_count):
         button = tkinter.Button(frame, text=value, font=(
             "Arial", 30), width=column_count - 1, height=1,
             command=lambda value=value: button_clicked(value))
+        
         button.grid(row=row + 1, column=col)
 
 
