@@ -83,7 +83,8 @@ def button_clicked(value):
             result = float(label["text"]) * -1
             label["text"] = remove_zero_decimal(result)
         elif value == "%":
-            pass
+            result = float(label["text"]) / 100
+            label["text"] = remove_zero_decimal(result)
     else:  # digit or .
         if value == ".":
             if value not in label["text"]:
