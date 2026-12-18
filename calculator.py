@@ -9,3 +9,7 @@ button_values = [
 ]
 
 right_symbols = ["÷", "×", "-", "+", "="]
+top_symbols = ["AC", "+/-", "%"]
+
+# colors' code of calculator
+# #d4d4d2 #1c1c1c #505050 #ff9500
