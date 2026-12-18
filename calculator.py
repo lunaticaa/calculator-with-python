@@ -65,6 +65,12 @@ def clear_all():
     operator = None
 
 
+def remove_zero_decimal(num):
+    if num % 1 == 0:
+        num = int(num)
+    return str(num)
+
+
 def button_clicked(value):
     global top_symbols, right_symbols, label, A, B, operator
     if value in right_symbols:
@@ -74,7 +80,8 @@ def button_clicked(value):
             clear_all()
             label["text"] = "0"
         elif value == "+/-":
-            pass
+            result = float(label["text"]) * -1
+            label["text"] = remove_zero_decimal(result)
         elif value == "%":
             pass
     else:  # digit or .
