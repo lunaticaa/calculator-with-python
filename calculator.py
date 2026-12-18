@@ -21,3 +21,7 @@ light_gray = "#d4d4d2"
 black_color = "#1c1c1c"
 dark_gray = "#505050"
 orange_color = "#ff9500"
+color_white = "white"
+
+# window setup
+window = tkinter.Tk() #create window
