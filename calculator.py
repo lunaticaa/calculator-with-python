@@ -60,7 +60,18 @@ operator = None
 
 def button_clicked(value):
     global top_symbols, right_symbols, label, A, B, operator
-    
+    if value in right_symbols:
+        pass
+    elif value in top_symbols:
+        pass
+    else:  # digit or .
+        if value == ".":
+            pass
+        elif value in "0123456789":
+            if label["text"] == "0":
+                label["text"] = value  # replace 0
+            else:
+                label["text"] += value  # append digit
 
 
 # centre the window
