@@ -33,5 +33,22 @@ label = tkinter.Label(frame, text="0", font=("Arial", 45),
                       background=black_color, foreground=color_white)
 
 label.grid(row=0, column=0)
+
+# buttons
+for row in range(row_count):
+    for col in range(column_count):
+        value = button_values[row][col]
+        button = tkinter.Button(frame, text=value, font=(
+            "Arial", 30), width=column_count - 1, height=1,
+            command=lambda value=value: button_clicked(value))
+        button.grid(row=row + 1, column=col)
+
+
 frame.pack()
+
+
+def button_clicked(value):
+    pass
+
+
 window.mainloop()
