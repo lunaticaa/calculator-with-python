@@ -29,5 +29,9 @@ window.title("calculator")
 window.resizable(False, False)
 
 frame = tkinter.Frame(window)
-label = tkinter.Label(frame, text="0" , font=("Arial", 45))
+label = tkinter.Label(frame, text="0", font=("Arial", 45),
+                      background=black_color, foreground=color_white)
+
+label.grid(row=0, column=0)
+frame.pack()
 window.mainloop()
