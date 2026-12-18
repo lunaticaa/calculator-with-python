@@ -11,5 +11,13 @@ button_values = [
 right_symbols = ["÷", "×", "-", "+", "="]
 top_symbols = ["AC", "+/-", "%"]
 
+row_count = len(button_values)  # 5
+column_count = len(button_values[0])  # 4
+
 # colors' code of calculator
 # #d4d4d2 #1c1c1c #505050 #ff9500
+
+light_gray = "#d4d4d2"
+black_color = "#1c1c1c"
+dark_gray = "#505050"
+orange_color = "#ff9500"
