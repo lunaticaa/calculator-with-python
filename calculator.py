@@ -24,4 +24,7 @@ orange_color = "#ff9500"
 color_white = "white"
 
 # window setup
-window = tkinter.Tk() #create window
+window = tkinter.Tk()  # create window
+window.title("calculator")
+window.resizable(False, False)
+window.mainloop()
