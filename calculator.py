@@ -27,4 +27,7 @@ color_white = "white"
 window = tkinter.Tk()  # create window
 window.title("calculator")
 window.resizable(False, False)
+
+frame = tkinter.Frame(window)
+label = tkinter.Label(frame, text="0" , font=("Arial", 45))
 window.mainloop()
