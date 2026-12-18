@@ -41,7 +41,12 @@ for row in range(row_count):
         button = tkinter.Button(frame, text=value, font=(
             "Arial", 30), width=column_count - 1, height=1,
             command=lambda value=value: button_clicked(value))
-        
+        if value in top_symbols:
+            button.config(foreground=black_color, background=light_gray)
+        elif value in right_symbols:
+            button.config(foreground=color_white, background=orange_color)
+        else:
+            button.config(foreground=color_white, background=dark_gray)
         button.grid(row=row + 1, column=col)
 
 
