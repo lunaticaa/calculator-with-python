@@ -1,3 +1,4 @@
+import math
 import tkinter
 
 button_values = [
@@ -106,6 +107,13 @@ def button_clicked(value):
         elif value == "%":
             result = float(label["text"]) / 100
             label["text"] = remove_zero_decimal(result)
+
+    elif value == "√":
+        number = float(label["text"])
+        if number < 0:
+            label["text"] = "Error"
+        else:
+            label["text"] = remove_zero_decimal(math.sqrt(number))
     else:  # digit or .
         if value == ".":
             if value not in label["text"]:
