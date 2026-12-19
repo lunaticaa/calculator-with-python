@@ -120,6 +120,12 @@ def button_clicked(value):
             label["text"] = "Error"
         else:
             label["text"] = remove_zero_decimal(math.sqrt(number))
+
+    elif value == "⌫":
+        text = label["text"][:-1]
+        if text == "" or text == "-":
+            text = "0"
+        label["text"] = text
     else:  # digit or .
         if value == ".":
             if value not in label["text"]:
