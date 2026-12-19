@@ -49,7 +49,13 @@ for row in range(row_count):
         else:
             button.config(foreground=color_white, background=dark_gray)
         button.grid(row=row + 1, column=col)
-
+# backspace button
+backspace_button = tkinter.Button(
+    frame, text="⌫", font=("Arial", 30), height=1,
+    foreground=black_color, background=light_gray,
+    command=lambda: button_clicked("⌫"))
+backspace_button.grid(row=row_count + 1, column=0,
+                      columnspan=column_count, sticky="we")
 
 frame.pack()
 
