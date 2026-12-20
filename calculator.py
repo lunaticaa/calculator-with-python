@@ -6,7 +6,7 @@ button_values = [
     ["7", "8", "9", "×"],
     ["4", "5", "6", "-"],
     ["1", "2", "3", "+"],
-    ["0", ".", "√", "="]
+    ["0", ".", "√", "="],
 ]
 
 right_symbols = ["÷", "×", "-", "+", "="]
@@ -30,8 +30,15 @@ window.title("calculator")
 window.resizable(False, False)
 
 frame = tkinter.Frame(window)
-label = tkinter.Label(frame, text="0", font=("Arial", 45),
-                      background=black_color, foreground=color_white, anchor="e", width=column_count)
+label = tkinter.Label(
+    frame,
+    text="0",
+    font=("Arial", 45),
+    background=black_color,
+    foreground=color_white,
+    anchor="e",
+    width=column_count,
+)
 
 label.grid(row=0, column=0, columnspan=column_count, sticky="we")
 
@@ -39,9 +46,14 @@ label.grid(row=0, column=0, columnspan=column_count, sticky="we")
 for row in range(row_count):
     for col in range(column_count):
         value = button_values[row][col]
-        button = tkinter.Button(frame, text=value, font=(
-            "Arial", 30), width=column_count - 1, height=1,
-            command=lambda value=value: button_clicked(value))
+        button = tkinter.Button(
+            frame,
+            text=value,
+            font=("Arial", 30),
+            width=column_count - 1,
+            height=1,
+            command=lambda value=value: button_clicked(value),
+        )
         if value in top_symbols:
             button.config(foreground=black_color, background=light_gray)
         elif value in right_symbols:
@@ -51,11 +63,15 @@ for row in range(row_count):
         button.grid(row=row + 1, column=col)
 # backspace button
 backspace_button = tkinter.Button(
-    frame, text="⌫", font=("Arial", 30), height=1,
-    foreground=black_color, background=light_gray,
-    command=lambda: button_clicked("⌫"))
-backspace_button.grid(row=row_count + 1, column=0,
-                      columnspan=column_count, sticky="we")
+    frame,
+    text="⌫",
+    font=("Arial", 30),
+    height=1,
+    foreground=black_color,
+    background=light_gray,
+    command=lambda: button_clicked("⌫"),
+)
+backspace_button.grid(row=row_count + 1, column=0, columnspan=column_count, sticky="we")
 
 frame.pack()
 
@@ -147,7 +163,6 @@ window_x = int((screen_width / 2 - (window_width / 2)))
 window_y = int((screen_height / 2 - (window_height / 2)))
 
 # format "(w)x(h)+(x)+y"
-window.geometry(
-    f"{window_width}x{window_height}+{window_x}+{window_y}")
+window.geometry(f"{window_width}x{window_height}+{window_x}+{window_y}")
 
 window.mainloop()
